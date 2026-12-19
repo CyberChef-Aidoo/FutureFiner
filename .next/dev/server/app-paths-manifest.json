@@ -1,0 +1,7 @@
+{
+  "/[category]/[slug]/page": "app/[category]/[slug]/page.js",
+  "/[category]/page": "app/[category]/page.js",
+  "/images/[...path]/route": "app/images/[...path]/route.js",
+  "/media/[...path]/route": "app/media/[...path]/route.js",
+  "/page": "app/page.js"
+}

@@ -1,0 +1,18 @@
+{
+  "/[category]/[slug]/page": "app/[category]/[slug]/page.js",
+  "/[category]/page": "app/[category]/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/api/events/[id]/calendar/route": "app/api/events/[id]/calendar/route.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/opportunities/[slug]/calendar/route": "app/api/opportunities/[slug]/calendar/route.js",
+  "/api/opportunities/route": "app/api/opportunities/route.js",
+  "/events/page": "app/events/page.js",
+  "/images/[...path]/route": "app/images/[...path]/route.js",
+  "/media/[...path]/route": "app/media/[...path]/route.js",
+  "/page": "app/page.js",
+  "/videos/page": "app/videos/page.js",
+  "/volunteer/page": "app/volunteer/page.js",
+  "/world-cup/page": "app/world-cup/page.js"
+}

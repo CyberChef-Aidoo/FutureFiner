@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/events/[id]/calendar": {},
+    "/api/opportunities/[slug]/calendar": {}
+  }
+}

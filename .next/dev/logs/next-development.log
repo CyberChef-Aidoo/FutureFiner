@@ -1,0 +1,74 @@
+{"timestamp":"00:00:01.281","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:20.355","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:28.808","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:28.812","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:28.814","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:28.819","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:28.820","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.222","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.244","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.277","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.304","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.332","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:29.534","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.104","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.144","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.254","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.274","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.308","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.342","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.364","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:30.438","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:31.121","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:38.101","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.132","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.253","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.384","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.527","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.567","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.609","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.661","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.714","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.760","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.799","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.816","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.844","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.868","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.897","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.921","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.963","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:38.982","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.000","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.019","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.036","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.087","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.132","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.173","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.207","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.237","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.341","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.368","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.394","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.410","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.433","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.454","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:39.498","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:40.806","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:40.810","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:40.812","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:57.085","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:57.116","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:57.131","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:59.545","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:59.605","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:59.654","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:00:59.684","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:01:00.219","source":"Server","level":"ERROR","message":"⨯ TypeError: letter.toUpper is not a function"}
+{"timestamp":"00:01:32.969","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:58.175","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:04:10.223","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:04:10.604","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
+{"timestamp":"00:12:02.293","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:12:11.936","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:12:11.936","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
+{"timestamp":"00:22:09.226","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

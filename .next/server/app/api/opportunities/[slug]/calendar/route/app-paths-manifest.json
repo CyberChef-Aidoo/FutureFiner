@@ -1,0 +1,3 @@
+{
+  "/api/opportunities/[slug]/calendar/route": "app/api/opportunities/[slug]/calendar/route.js"
+}

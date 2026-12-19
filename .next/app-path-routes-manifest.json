@@ -1,0 +1,18 @@
+{
+  "/[category]/[slug]/page": "/[category]/[slug]",
+  "/[category]/page": "/[category]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/events/[id]/calendar/route": "/api/events/[id]/calendar",
+  "/api/health/route": "/api/health",
+  "/api/opportunities/[slug]/calendar/route": "/api/opportunities/[slug]/calendar",
+  "/api/opportunities/route": "/api/opportunities",
+  "/events/page": "/events",
+  "/images/[...path]/route": "/images/[...path]",
+  "/media/[...path]/route": "/media/[...path]",
+  "/page": "/",
+  "/videos/page": "/videos",
+  "/volunteer/page": "/volunteer",
+  "/world-cup/page": "/world-cup"
+}

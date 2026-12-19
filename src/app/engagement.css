@@ -1,0 +1,61 @@
+/* Useful next steps, without accounts, invented activity, or a database. */
+.deadline-watch-section{background:#fffefa;padding:0 0 32px}
+.deadline-watch{display:flex;align-items:center;gap:16px;padding:20px 24px;border:1px solid #dfe7d2;border-radius:7px;background:#f4f6ec}
+.deadline-watch-icon{display:grid;place-items:center;width:43px;height:43px;background:#e7efd9;border-radius:50%;color:#789460;flex-shrink:0}
+.deadline-watch>div{flex:1;min-width:0}
+.deadline-watch h2{font-family:Inter,Arial,sans-serif;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:0;color:#5e7650}
+.deadline-watch h2 strong{font-weight:600;color:var(--red)}
+.deadline-watch p{font-size:10px;line-height:1.8;color:#8b9a78;margin-top:4px}
+.deadline-watch>a{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:500;color:var(--red);white-space:nowrap}
+.browse-deadline-tools{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:15px}
+.closing-soon-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:8px 11px;border:1px solid #dfe7d2;border-radius:4px;background:#fffefa;color:#7f916d;font-size:10px;line-height:1.5}
+.closing-soon-toggle.active{border-color:#ddb196;background:#fff1e4;color:#ab714e}
+.browse-deadline-tools>span{font-size:8px;line-height:1.8;color:#9aa88a}
+.application-status.closing-soon{color:#b27d46}
+.application-status.closing-soon>span{background:#c08a4e}
+.application-status.rolling,.application-status.unconfirmed{color:#93927b}
+.application-status.rolling>span,.application-status.unconfirmed>span{background:#a8a58e}
+.deadline-reminder{margin-top:11px}
+.deadline-reminder-button{width:100%;min-height:40px;font-size:10px;gap:8px;padding:11px 12px;color:#778e5e}
+.deadline-reminder>p{font-size:8px;line-height:1.85;color:#98a985;margin-top:9px}
+.deadline-reminder>.form-error{font-size:9px;color:#b76142;padding:10px;margin-top:12px}
+.detail-aside.has-plan{position:static}
+.application-plan{margin-top:19px;border:1px solid #dfe8d1;border-radius:8px;background:#fffefa;padding:24px 22px}
+.application-plan-heading{display:flex;align-items:center;gap:10px}
+.application-plan-heading>span{display:grid;place-items:center;width:36px;height:36px;border-radius:8px;background:#edf2e4;color:#8ca571;flex-shrink:0}
+.application-plan-heading>div{flex:1;min-width:0}
+.application-plan-heading small{display:block;font-size:6.5px;letter-spacing:1.1px;color:#a1b18b}
+.application-plan-heading h3{font-size:15px;line-height:1.5;letter-spacing:-.25px;margin-top:4px}
+.application-plan-heading>button{height:26px;width:26px;color:#9aac85;flex-shrink:0}
+.plan-progress-label{font-size:9px;color:#96a77e;margin:18px 0 8px}
+.plan-progress{appearance:none;-webkit-appearance:none;display:block;width:100%;height:5px;border:0;border-radius:5px;background:#ebf0df;overflow:hidden;accent-color:#98ae7d}
+.plan-progress::-webkit-progress-bar{background:#ebf0df;border-radius:5px}
+.plan-progress::-webkit-progress-value{background:#98ae7d;border-radius:5px;transition:width .2s}
+.plan-progress::-moz-progress-bar{background:#98ae7d;border-radius:5px}
+.application-plan-steps{list-style:none;padding:0;margin:20px 0 0}
+.application-plan-steps>li{margin-bottom:17px}
+.application-plan-steps label{display:flex;align-items:flex-start;gap:9px;cursor:pointer}
+.application-plan-steps input{height:15px;width:15px;accent-color:#78985a;flex-shrink:0;margin:3px 0 0}
+.application-plan-steps label>span{flex:1;min-width:0}
+.application-plan-steps strong{display:block;font-size:10px;font-weight:500;line-height:1.8;color:#70875a}
+.application-plan-steps small{display:block;font-size:8px;line-height:1.8;color:#a1b18d;margin-top:3px}
+.application-plan-steps .is-checked strong{color:#8fa37a}
+.plan-privacy-note{font-size:8px;line-height:1.9;color:#9aab82;border-top:1px solid #e6edd8;padding-top:15px;margin-top:18px}
+.plan-save-hint{font-size:8px;line-height:1.8;color:#a1b18a;margin-top:9px}
+.plan-shortlist-link{display:inline-flex;align-items:center;gap:7px;color:var(--red);font-size:9px;margin-top:13px}
+.plan-complete{display:flex;align-items:flex-start;gap:7px;padding:11px;background:#eef5e0;border:1px solid #dde9cc;border-radius:4px;font-size:9px;line-height:1.8;color:#84a164;margin-top:5px}
+.plan-complete>svg{margin-top:2px;flex-shrink:0}
+.plan-closed-note{font-size:8px;line-height:1.9;color:#ab9377;background:#faf2e6;border:1px solid #e9ddc8;padding:10px 11px;border-radius:4px;margin-top:15px}
+.application-plan-badge{display:inline-flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #e2e9d6;border-radius:4px;font-size:8px;color:#8da473;background:#f5f8ee;margin:0 0 15px;line-height:1.7;max-width:100%}
+.application-plan-badge.is-submitted{color:#6b8950;background:#edf3e2;border-color:#d9e4c8}
+.saved-planner-note{display:flex;align-items:flex-start;gap:9px;font-size:11px;line-height:1.9;color:#8c9e75;background:#eef3e5;border:1px solid #dfe8d0;padding:15px 18px;border-radius:6px;margin-bottom:23px}
+.saved-planner-note>svg{margin-top:3px;flex-shrink:0}
+.newsletter-community-cta{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:500;line-height:1.6;border:1px solid #d7dfc5;background:#f7f8ed;color:#72895d;padding:11px 13px;border-radius:4px;margin-top:13px}
+.newsletter-community-cta>span{flex:1;min-width:0}
+.newsletter-community-cta:hover{border-color:#a9bb8e;color:#4d7135}
+.nav-dropdown{max-height:calc(100dvh - 110px);overflow-y:auto}
+@media(max-width:1200px){.application-plan{padding:22px 19px}.application-plan-heading{gap:8px}.application-plan-heading h3{font-size:13px}.application-plan-heading small{font-size:6px;letter-spacing:.8px}.application-plan-heading>span{width:32px;height:33px}.application-plan-heading>span>svg{width:19px}.deadline-reminder-button{font-size:9px}.deadline-watch h2{font-size:13px}.deadline-watch p{font-size:9px}.deadline-watch>a{font-size:10px}.newsletter-community-cta{font-size:9px}}
+@media(max-width:850px){.deadline-watch{gap:13px;padding:19px 20px}.deadline-watch h2{font-size:12px}.deadline-watch p{font-size:8px}.deadline-watch>a{font-size:9px;gap:7px}.deadline-watch-icon{height:37px;width:37px}.browse-deadline-tools>span{font-size:7px;max-width:275px;text-align:right}.application-plan{padding:21px 18px}.application-plan-heading h3{font-size:13px}.application-plan-heading>span{width:29px;height:31px}.application-plan-steps strong{font-size:9px}.application-plan-steps small{font-size:7px}.newsletter-community-cta{font-size:11px}}
+@media(max-width:650px){.deadline-watch-section{padding-bottom:26px}.deadline-watch{display:grid;grid-template-columns:35px minmax(0,1fr);gap:12px;padding:19px 17px}.deadline-watch-icon{width:33px;height:34px}.deadline-watch-icon>svg{width:20px}.deadline-watch h2{font-size:12px;line-height:1.7}.deadline-watch p{font-size:9px;line-height:1.9;margin-top:6px}.deadline-watch>a{grid-column:2;font-size:10px;gap:7px;justify-self:start;margin-top:1px}.browse-deadline-tools{flex-direction:column;align-items:flex-start;gap:9px;margin-top:14px}.closing-soon-toggle{font-size:9px;padding:8px 10px}.browse-deadline-tools>span{max-width:none;text-align:left;font-size:7px}.deadline-reminder-button{font-size:11px;min-height:42px}.deadline-reminder>p{font-size:9px;line-height:1.9}.application-plan{padding:24px 22px;margin-top:20px}.application-plan-heading{gap:11px}.application-plan-heading>span{width:37px;height:38px}.application-plan-heading>span>svg{width:22px}.application-plan-heading small{font-size:7px;letter-spacing:1px}.application-plan-heading h3{font-size:17px;line-height:1.5}.application-plan-heading>button{width:28px;height:28px}.plan-progress-label{font-size:10px;margin-top:20px}.plan-progress{height:6px}.application-plan-steps{margin-top:23px}.application-plan-steps>li{margin-bottom:20px}.application-plan-steps label{gap:11px}.application-plan-steps input{height:17px;width:17px;margin-top:3px}.application-plan-steps strong{font-size:12px;line-height:1.7}.application-plan-steps small{font-size:10px;line-height:1.8;margin-top:4px}.plan-privacy-note,.plan-save-hint{font-size:9px;line-height:1.9}.plan-shortlist-link{font-size:10px}.plan-complete{font-size:10px;padding:12px}.plan-closed-note{font-size:9px;padding:12px}.application-plan-badge{font-size:9px;padding:8px 10px}.saved-planner-note{font-size:10px;gap:8px;padding:14px}.newsletter-community-cta{font-size:9px;padding:11px;gap:7px}.newsletter-community-cta>svg{width:14px}}
+@media(max-width:380px){.application-plan{padding:22px 19px}.application-plan-heading h3{font-size:15px}.application-plan-heading small{font-size:6px}.application-plan-steps strong{font-size:11px}.application-plan-steps small{font-size:9px}.deadline-reminder-button{font-size:10px}.application-plan-badge{font-size:8px}.newsletter-community-cta{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.plan-progress::-webkit-progress-value{transition:none}}

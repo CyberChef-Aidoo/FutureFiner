@@ -1,0 +1,22 @@
+export type Opportunity = {
+  slug: string;
+  category: string;
+  title: string;
+  displayTitle: string;
+  organization: string;
+  mark: string;
+  date: string;
+  deadline: string;
+  location: string;
+  benefit: string;
+  applyUrl: string;
+  excerpt: string;
+  content: string;
+  tags: string[];
+  featured: boolean;
+  expired: boolean;
+  image: string;
+  imageAlt: string;
+  kind: string;
+  isMatchPreview?: boolean;
+};
